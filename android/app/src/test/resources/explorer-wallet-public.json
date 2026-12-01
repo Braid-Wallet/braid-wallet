@@ -1,0 +1,101 @@
+{
+  "address": {
+    "bech32": {
+      "data": "11ec46f857d4fe9fe20b2f9f80f3ae5d573aa84c",
+      "version": 0
+    },
+    "encoding": "bech32",
+    "validateaddress": {
+      "isvalid": true,
+      "address": "tw1qz8kyd7zh6nlflcst970cpuawt4tn42zvsjtyne",
+      "scriptPubKey": "001411ec46f857d4fe9fe20b2f9f80f3ae5d573aa84c",
+      "isscript": false,
+      "iswitness": true,
+      "witness_version": 0,
+      "witness_program": "11ec46f857d4fe9fe20b2f9f80f3ae5d573aa84c"
+    },
+    "electrumScripthash": "3e4900e005c75f7c04cd4defd5da4830efb6c6e43c0584575012902ee33cc222",
+    "txHistory": {
+      "txCount": 1,
+      "txids": [
+        "82785224a334ba59298b0cd38d675aba11b5f1d61ffb25a7a3f3406b770612fe"
+      ],
+      "blockHeightsByTxid": {
+        "82785224a334ba59298b0cd38d675aba11b5f1d61ffb25a7a3f3406b770612fe": 34454
+      },
+      "balanceSat": 2000000000,
+      "request": {
+        "limit": 10,
+        "offset": 0,
+        "sort": "desc"
+      }
+    }
+  },
+  "genesis": {
+    "hash": "0000000000010248a159720bbe1efa86184e3df2b244a3987d3a7f4632dc2069",
+    "confirmations": 34910,
+    "height": 0,
+    "version": 204801,
+    "versionHex": "00032001",
+    "merkleroot": "cd8d535e2a83f619cf7ba92fcf7d2845266abdee9bfc43ea6e14c5aef3f1860d",
+    "time": 1786825636,
+    "mediantime": 1786825636,
+    "nonce": 1923790317,
+    "bits": "1b01cde6",
+    "target": "000000000001cde6000000000000000000000000000000000000000000000000",
+    "difficulty": 36321.75092603555,
+    "chainwork": "00000000000000000000000000000000000000000000000000008de24e1efe6b",
+    "nTx": 1,
+    "nextblockhash": "00000000000075e654093f644f406d5bdd1318e0dc314b2782f19f9d20404a6f",
+    "strippedsize": 306,
+    "size": 306,
+    "weight": 1224,
+    "coinbase_tx": {
+      "version": 1,
+      "locktime": 0,
+      "sequence": 4294967295,
+      "coinbase": "04ffff001d01044c595477697374436f696e2031352f4175672f32303236202d20426974636f696e20626c6f632039363235353520323265343665386566346562613732333931623635613734303931343861353835613532653832643432313036"
+    },
+    "tx": [
+      "cd8d535e2a83f619cf7ba92fcf7d2845266abdee9bfc43ea6e14c5aef3f1860d"
+    ],
+    "coinbaseTx": {
+      "hex": "01000000010000000000000000000000000000000000000000000000000000000000000000ffffffff6204ffff001d01044c595477697374436f696e2031352f4175672f32303236202d20426974636f696e20626c6f632039363235353520323265343665386566346562613732333931623635613734303931343861353835613532653832643432313036ffffffff010094357700000000434104191440969f973f172d72fc7279baba66567eb1d4ae13bcba68cc407c65665adcc8d629962ad6b5b65905e47b44c04c6a038f433fee3a96d0aa9ab4d0412b1878ac00000000",
+      "txid": "cd8d535e2a83f619cf7ba92fcf7d2845266abdee9bfc43ea6e14c5aef3f1860d",
+      "hash": "cd8d535e2a83f619cf7ba92fcf7d2845266abdee9bfc43ea6e14c5aef3f1860d",
+      "size": 225,
+      "vsize": 225,
+      "weight": 900,
+      "version": 1,
+      "locktime": 0,
+      "vin": [
+        {
+          "coinbase": "04ffff001d01044c595477697374436f696e2031352f4175672f32303236202d20426974636f696e20626c6f632039363235353520323265343665386566346562613732333931623635613734303931343861353835613532653832643432313036",
+          "sequence": 4294967295
+        }
+      ],
+      "vout": [
+        {
+          "value": 20,
+          "n": 0,
+          "scriptPubKey": {
+            "asm": "04191440969f973f172d72fc7279baba66567eb1d4ae13bcba68cc407c65665adcc8d629962ad6b5b65905e47b44c04c6a038f433fee3a96d0aa9ab4d0412b1878 OP_CHECKSIG",
+            "hex": "4104191440969f973f172d72fc7279baba66567eb1d4ae13bcba68cc407c65665adcc8d629962ad6b5b65905e47b44c04c6a038f433fee3a96d0aa9ab4d0412b1878ac",
+            "type": "pubkey"
+          }
+        }
+      ],
+      "blockhash": "0000000000010248a159720bbe1efa86184e3df2b244a3987d3a7f4632dc2069",
+      "time": 1786825636,
+      "blocktime": 1786825636,
+      "confirmations": 34909
+    },
+    "totalFees": "0",
+    "miner": null,
+    "subsidy": "20"
+  },
+  "tip": {
+    "height": 34912,
+    "hash": "000000000000184f0080bd7f2b3e9489220f237f4fb7e0061b9f8e05e875beff"
+  }
+}

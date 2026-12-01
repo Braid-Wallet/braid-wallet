@@ -1,0 +1,19 @@
+{
+  "warning": "Public disposable scalar 2. NEVER FUND.",
+  "vectors": [
+    {
+      "compressed": true,
+      "wif": "VYuhM9YcnfpY4sZFjdBMebG12rmu7mLJRGE9zfsGmMTNMtJHyn6Z",
+      "legacyAddress": "TAaZh5PrSBKg6cCCTrEToGrGrnPKTQ3quQ",
+      "publicKey": "02c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5",
+      "publicKeyHash": "06afd46bcdfd22ef94ac122aa11f241244a37ecc"
+    },
+    {
+      "compressed": false,
+      "wif": "7UAg3kdAU7Xi2LA7xsnr5tiTk1rbTudzsMfn5um1rUHrFJdJb3d",
+      "legacyAddress": "TVYtHN7kQhKSBg4UxZ9ZCCNgArCkiV8f7c",
+      "publicKey": "04c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee51ae168fea63dc339a3c58419466ceaeef7f632653266d0e1236431a950cfe52a",
+      "publicKeyHash": "d6c8e828c1eca1bba065e1b83e1dc2a36e387a42"
+    }
+  ]
+}

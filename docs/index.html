@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Braid Wallet</title>
+<meta name="description" content="Open-source Android wallet for TwistCoin, Bitcoin and Bitcoin Cash. One set of recovery words, keys kept on your phone.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2314324a'/%3E%3Cstop offset='1' stop-color='%23127a78'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='url(%23g)'/%3E%3Cpath d='M20 12c14 10-14 30 0 40M32 12c14 10-14 30 0 40M44 12c-14 10 14 30 0 40' stroke='white' stroke-width='4.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --ink:#14202e; --muted:#5b6878; --line:#dfe3e8;
+  --brand:#127a78; --brand-ink:#ffffff; --navy:#14324a;
+  --twist:#F4845F; --btc:#F7931A; --bch:#0AC18E;
+  --code:#eef1f4; --warn:#8a4b00; --warn-bg:#fff4e0;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e141b; --card:#16202a; --ink:#e8edf2; --muted:#9aa7b4; --line:#26323e;
+    --brand:#2bb3ad; --brand-ink:#04110f; --navy:#9fd2ff; --code:#1d2833; --warn:#ffcf8a; --warn-bg:#2b2112;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e141b; --card:#16202a; --ink:#e8edf2; --muted:#9aa7b4; --line:#26323e;
+  --brand:#2bb3ad; --brand-ink:#04110f; --navy:#9fd2ff; --code:#1d2833; --warn:#ffcf8a; --warn-bg:#2b2112;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding:48px 0 28px;text-align:center}
+.mark{width:84px;height:84px;border-radius:22px;box-shadow:0 10px 30px rgba(18,122,120,.28)}
+h1{font-size:clamp(2rem,6vw,2.8rem);letter-spacing:-.02em;margin:18px 0 6px}
+.lede{color:var(--muted);font-size:1.12rem;max-width:34em;margin:0 auto}
+.coins{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:20px 0 6px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:var(--card);border:1.5px solid var(--line);font-weight:600;font-size:.95rem}
+.dot{width:12px;height:12px;border-radius:50%}
+.cta{margin:26px 0 8px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--brand);color:var(--brand-ink);text-decoration:none;font-weight:800;font-size:1.1rem;padding:15px 28px;border-radius:16px;
+  box-shadow:0 6px 0 rgba(0,0,0,.18),0 12px 24px rgba(18,122,120,.25);transition:transform .08s ease,box-shadow .08s ease}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.18),0 4px 10px rgba(18,122,120,.2)}
+.btn:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.small{color:var(--muted);font-size:.92rem}
+section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 22px;margin:18px 0}
+h2{font-size:1.25rem;margin:0 0 12px}
+ul,ol{margin:0;padding-left:1.25em}
+li{margin:6px 0}
+code,.fp{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--code);border-radius:8px}
+code{padding:2px 6px;font-size:.92em}
+.fp{display:block;padding:12px 14px;overflow-wrap:anywhere;font-size:.9rem;margin-top:8px}
+.warn{background:var(--warn-bg);color:var(--warn);border-radius:14px;padding:12px 14px;margin-top:12px;font-size:.95rem}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+td,th{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+.scroll{overflow-x:auto}
+footer{text-align:center;color:var(--muted);font-size:.9rem;padding:24px 0 48px}
+a{color:var(--brand)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <svg class="mark" viewBox="0 0 64 64" role="img" aria-label="Braid Wallet logo">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14324a"/><stop offset="1" stop-color="#127a78"/></linearGradient></defs>
+    <rect width="64" height="64" rx="15" fill="url(#g)"/>
+    <path d="M20 12c14 10-14 30 0 40M32 12c14 10-14 30 0 40M44 12c-14 10 14 30 0 40" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  </svg>
+  <h1>Braid Wallet</h1>
+  <p class="lede">A simple, open-source Android wallet. One set of recovery words for all your coins, with your keys kept on your phone.</p>
+  <div class="coins">
+    <span class="chip"><span class="dot" style="background:var(--twist)"></span>TwistCoin</span>
+    <span class="chip"><span class="dot" style="background:var(--btc)"></span>Bitcoin</span>
+    <span class="chip"><span class="dot" style="background:var(--bch)"></span>Bitcoin Cash</span>
+  </div>
+  <div class="cta">
+    <a class="btn" id="download" href="#releases">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Download for Android
+    </a>
+    <span class="small">Free · Android 8 or newer · <a id="all-releases" href="#releases">all versions and release notes</a></span>
+  </div>
+</header>
+
+<section>
+  <h2>What it does</h2>
+  <ul>
+    <li>Send and receive TwistCoin, Bitcoin and Bitcoin Cash, with QR scanning.</li>
+    <li>24 recovery words back up everything. Keys are encrypted on the phone and never leave it.</li>
+    <li>Every payment is reviewed and confirmed with your phone unlock.</li>
+    <li>Import or sweep old paper-wallet keys, and watch any address without holding its key.</li>
+    <li>Use public servers, or your own Bitcoin node.</li>
+    <li>No account, no sign-up, no tracking.</li>
+  </ul>
+</section>
+
+<section id="install">
+  <h2>Installing</h2>
+  <ol>
+    <li>Tap <strong>Download for Android</strong> on your phone and open the downloaded file.</li>
+    <li>If Android asks, allow your browser to install apps.</li>
+    <li>Open Braid Wallet, create a wallet and <strong>write your 24 recovery words on paper</strong>. Keep them safe and private.</li>
+  </ol>
+  <p class="warn">Android may warn about apps from outside the Play Store. That is expected for apps distributed directly. From 2027, Google plans extra steps for installing such apps; if your phone shows them, follow the on-screen “advanced” install option.</p>
+</section>
+
+<section id="verify">
+  <h2>Check it's the real app</h2>
+  <p>Official releases are signed with this certificate (SHA-256). Any app claiming to be Braid Wallet with a different certificate is not ours.</p>
+  <span class="fp">a1350d79 916f1d2c 717aaf22 3fd1a3af f5e81dd0 02213463 f9037823 bebb4dda</span>
+  <p class="small">On a computer: <code>apksigner verify --print-certs Braid-Wallet.apk</code></p>
+</section>
+
+<section>
+  <h2>Restoring in another wallet</h2>
+  <div class="scroll">
+  <table>
+    <tr><th>Coin</th><th>Path</th><th>Addresses</th></tr>
+    <tr><td>TwistCoin</td><td><code>m/84'/8433'/0'</code></td><td><code>tw1q…</code></td></tr>
+    <tr><td>Bitcoin</td><td><code>m/84'/0'/0'</code></td><td><code>bc1q…</code></td></tr>
+    <tr><td>Bitcoin Cash</td><td><code>m/44'/145'/0'</code></td><td><code>bitcoincash:q…</code></td></tr>
+  </table>
+  </div>
+  <p class="small">24 English BIP39 words, no passphrase. Imported private keys are not covered by the words; keep their own backups.</p>
+</section>
+
+<section>
+  <h2>Open source</h2>
+  <p>All the code is public so anyone can check what the app does. It has not been independently audited yet, so start with small amounts.</p>
+  <p><a id="source" href="#">View the source code</a> · <a id="security" href="#">Security notes</a></p>
+</section>
+
+<footer>Braid Wallet · MIT licence</footer>
+</div>
+<script>
+// Works out the GitHub links from this page's own address (owner.github.io/repo), so nothing needs editing.
+(function(){
+  try{
+    var host=location.hostname, parts=location.pathname.split('/').filter(Boolean);
+    if(!/\.github\.io$/.test(host)) return;
+    var owner=host.replace(/\.github\.io$/,''), repo=parts[0]||(owner+'.github.io');
+    var base='https://github.com/'+owner+'/'+repo;
+    document.getElementById('download').href=base+'/releases/latest/download/Braid-Wallet.apk';
+    document.getElementById('all-releases').href=base+'/releases';
+    document.getElementById('source').href=base;
+    document.getElementById('security').href=base+'/blob/main/SECURITY.md';
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
