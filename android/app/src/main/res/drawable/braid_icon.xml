@@ -1,0 +1,24 @@
+<!-- Braid Wallet icon: three strands woven together (several coins, one wallet). Drawn in code, no third-party artwork. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:width="64dp" android:height="64dp" android:viewportWidth="64" android:viewportHeight="64">
+    <path android:pathData="M16,0H48Q64,0 64,16V48Q64,64 48,64H16Q0,64 0,48V16Q0,0 16,0">
+        <aapt:attr name="android:fillColor"><gradient android:startX="0" android:startY="0" android:endX="64" android:endY="64" android:type="linear"><item android:offset="0" android:color="#14324F"/><item android:offset="1" android:color="#1F6F78"/></gradient></aapt:attr>
+    </path>
+    <path android:pathData="M23.00,13.00L35.15,21.00" android:strokeColor="#14324F" android:strokeWidth="7.5" android:strokeLineCap="round"/>
+    <path android:pathData="M23.00,13.00L35.15,21.00" android:strokeColor="#FFF8F2" android:strokeWidth="4.6" android:strokeLineCap="round"/>
+    <path android:pathData="M41.00,16.75L28.85,24.75" android:strokeColor="#14324F" android:strokeWidth="7.5" android:strokeLineCap="round"/>
+    <path android:pathData="M41.00,16.75L28.85,24.75" android:strokeColor="#FFF8F2" android:strokeWidth="4.6" android:strokeLineCap="round"/>
+    <path android:pathData="M23.00,20.50L35.15,28.50" android:strokeColor="#14324F" android:strokeWidth="7.5" android:strokeLineCap="round"/>
+    <path android:pathData="M23.00,20.50L35.15,28.50" android:strokeColor="#FFF8F2" android:strokeWidth="4.6" android:strokeLineCap="round"/>
+    <path android:pathData="M41.00,24.25L28.85,32.25" android:strokeColor="#14324F" android:strokeWidth="7.5" android:strokeLineCap="round"/>
+    <path android:pathData="M41.00,24.25L28.85,32.25" android:strokeColor="#FFF8F2" android:strokeWidth="4.6" android:strokeLineCap="round"/>
+    <path android:pathData="M23.00,28.00L35.15,36.00" android:strokeColor="#14324F" android:strokeWidth="7.5" android:strokeLineCap="round"/>
+    <path android:pathData="M23.00,28.00L35.15,36.00" android:strokeColor="#FFF8F2" android:strokeWidth="4.6" android:strokeLineCap="round"/>
+    <path android:pathData="M41.00,31.75L28.85,39.75" android:strokeColor="#14324F" android:strokeWidth="7.5" android:strokeLineCap="round"/>
+    <path android:pathData="M41.00,31.75L28.85,39.75" android:strokeColor="#FFF8F2" android:strokeWidth="4.6" android:strokeLineCap="round"/>
+    <path android:pathData="M23.00,35.50L35.15,43.50" android:strokeColor="#14324F" android:strokeWidth="7.5" android:strokeLineCap="round"/>
+    <path android:pathData="M23.00,35.50L35.15,43.50" android:strokeColor="#FFF8F2" android:strokeWidth="4.6" android:strokeLineCap="round"/>
+    <path android:pathData="M41.00,39.25L28.85,47.25" android:strokeColor="#14324F" android:strokeWidth="7.5" android:strokeLineCap="round"/>
+    <path android:pathData="M41.00,39.25L28.85,47.25" android:strokeColor="#FFF8F2" android:strokeWidth="4.6" android:strokeLineCap="round"/>
+    <path android:pathData="M23.00,43.00L35.15,51.00" android:strokeColor="#14324F" android:strokeWidth="7.5" android:strokeLineCap="round"/>
+    <path android:pathData="M23.00,43.00L35.15,51.00" android:strokeColor="#FFF8F2" android:strokeWidth="4.6" android:strokeLineCap="round"/>
+</vector>
