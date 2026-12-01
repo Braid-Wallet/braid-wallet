@@ -28,7 +28,7 @@ Braid Wallet is an independent, open-source Android wallet for TwistCoin (with B
 ## Things that would help users (suggestions only)
 
 1. **Coin type for the HD path.** `8433` is this app's own choice, not a registered SLIP-44 number. Choosing an official one would let other wallets restore TwistCoin words automatically. Braid's restore screen accepts other settings, and could adopt an official number.
-2. **A public Electrum (Fulcrum) server** for TwistCoin would give wallets a faster, standard way to read balances than the explorer API.
+2. **A public Fulcrum server.** We noticed the TwistCoin Fulcrum project. If a public server is (or will be) running, please share its address and port: Braid can use it as a faster, standard way to read balances than the explorer API.
 3. **Keeping the explorer API stable**, or announcing changes, avoids breaking wallets that depend on it.
 4. **A link from twistcoin.org** to the download page, if you're happy with the app.
 
