@@ -11,7 +11,7 @@ An open-source Android wallet for **TwistCoin**, **Bitcoin** and **Bitcoin Cash*
 
 ## New to TwistCoin?
 
-To try receiving and sending, ask for a few free test coins: [request test coins](https://github.com/Braid-Wallet/braid-wallet/issues/new?title=Test%20coins%20please&body=My%20TwistCoin%20address%20%28Braid%3A%20Receive%20%E2%86%92%20TwistCoin%20%E2%86%92%20Copy%29%3A%0A%0Atw1q...%0A%0AOne%20request%20per%20person%2C%20please.%20A%20few%20TWIST%20will%20be%20sent%20so%20you%20can%20try%20receiving%20and%20sending.). You'll need a (free) GitHub account. Paste your TwistCoin address and a few TWIST will be sent to you, usually within a day.
+To try receiving and sending, ask for a few free test coins: [request test coins](https://github.com/Braid-Wallet/braid-wallet/issues/new?title=Test%20coins%20please&body=My%20TwistCoin%20address%20%28Braid%3A%20Receive%20%E2%86%92%20TwistCoin%20%E2%86%92%20Copy%29%3A%0A%0Atw1q...%0A%0AOne%20request%20per%20person%2C%20please.%20A%20few%20TWIST%20will%20be%20sent%20so%20you%20can%20try%20receiving%20and%20sending.%0A%0A%40Braid-Wallet). You'll need a (free) GitHub account. Paste your TwistCoin address and a few TWIST will be sent to you, usually within a day.
 
 ## Recovery details
 
